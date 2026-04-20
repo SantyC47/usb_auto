@@ -1,0 +1,5 @@
+[Autorun]
+Label=USB Auto Copy
+Icon=icono.ico
+Open=pythonw usb_auto_copy.py
+Action=Ejecutar copia automática
